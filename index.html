@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FileLab Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+
+    <div class="border">
+        <h2 class="title">FileLab Calculator</h2>
+        <div class="calc">
+            <input type="text" name="" id="display" readonly value="">
+            <input type="file" name="" id="money">
+            <div class="operators">
+
+                <button class="operate plus" onclick="opera1()">+</button>
+                <button class="operate sub" onclick="opera2()">-</button>
+                <button class="operate mult" onclick="opera3()">x</button>
+                <button class="operate divd" onclick="opera4()">÷</button>
+
+            </div>
+            <div class="keypad">
+                <button class="btn" onclick="number1()">1</button>
+                <button class="btn" onclick="number2()">2</button>
+                <button class="btn" onclick="number3()">3</button>
+
+
+                <button class="btn" onclick="number4()">4</button>
+                <button class="btn" onclick="number5()">5</button>
+                <button class="btn" onclick="number6()">6</button>
+
+                <button class="btn" onclick="number7()">7</button>
+                <button class="btn" onclick="number8()">8</button>
+                <button class="btn" onclick="number9()">9</button>
+
+
+                <button class="btn delete-btn" onclick="number10()">DEL</button>
+                <button class="btn" onclick="number11()" ondblclick="showFile()">0</button>
+                <button class="btn" onclick="number12()" ondblclick="hideFile()">=</button>
+            </div>
+        </div>
+    </div>
+
+    <p class="footnote">Built on the day DEC 16 2026</p>
+    </div>
+</body>
+
+</html>
+
+<script src="./calculator.js"></script>
